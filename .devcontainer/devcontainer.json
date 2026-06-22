@@ -9,7 +9,7 @@
 	"postCreateCommand": "./.devcontainer/postCreateCommand.sh",
 	"features": {
 		"ghcr.io/devcontainers/features/aws-cli:1": {},
-		"ghcr.io/devcontainers/features/node:1": {
+		"ghcr.io/devcontainers/features/node:2": {
 			"version": "18"
 		},
 		"ghcr.io/devcontainers/features/docker-in-docker:2": {
